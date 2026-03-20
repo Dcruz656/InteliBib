@@ -1,0 +1,514 @@
+
+{
+  "entities": {
+    "UserAccount": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "UserAccount",
+      "type": "object",
+      "description": "Represents a user account within the IntelliLib system.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the user account."
+        },
+        "firstName": {
+          "type": "string",
+          "description": "User's first name."
+        },
+        "lastName": {
+          "type": "string",
+          "description": "User's last name."
+        },
+        "email": {
+          "type": "string",
+          "description": "User's email address.",
+          "format": "email"
+        },
+        "registrationDate": {
+          "type": "string",
+          "description": "Date and time the user registered.",
+          "format": "date-time"
+        },
+        "notificationPreferences": {
+          "type": "string",
+          "description": "User's notification preferences (e.g., email, SMS).  Could be a serialized JSON object.",
+          "format": "string"
+        },
+        "role": {
+          "type": "string",
+          "description": "The user's role in the system.",
+          "enum": ["user", "bibliotecario", "superadmin"]
+        },
+        "debtAmount": {
+          "type": "number",
+          "description": "The outstanding debt amount for the user."
+        }
+      },
+      "required": [
+        "id",
+        "firstName",
+        "lastName",
+        "email",
+        "registrationDate"
+      ]
+    },
+    "LibraryResource": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "LibraryResource",
+      "type": "object",
+      "description": "Represents a library resource, such as a book, article, or digital archive.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the library resource."
+        },
+        "title": {
+          "type": "string",
+          "description": "Title of the resource."
+        },
+        "author": {
+          "type": "string",
+          "description": "Author of the resource."
+        },
+        "publicationDate": {
+          "type": "string",
+          "description": "Date of publication.",
+          "format": "date-time"
+        },
+        "resourceType": {
+          "type": "string",
+          "description": "Type of resource (e.g., book, article, video)."
+        },
+        "url": {
+          "type": "string",
+          "description": "URL to access the resource, if applicable.",
+          "format": "uri"
+        },
+        "keywords": {
+          "type": "array",
+          "description": "Keywords associated with the resource.",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "author",
+        "resourceType"
+      ]
+    },
+    "SearchHistory": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "SearchHistory",
+      "type": "object",
+      "description": "Represents a user's search history within the IntelliLib system.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the search entry."
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to UserAccount. (Relationship: UserAccount 1:N SearchHistory)"
+        },
+        "searchTerm": {
+          "type": "string",
+          "description": "The search term entered by the user."
+        },
+        "timestamp": {
+          "type": "string",
+          "description": "Timestamp of the search.",
+          "format": "date-time"
+        },
+        "results": {
+          "type": "array",
+          "description": "A list of LibraryResource ids returned by the search.",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "searchTerm",
+        "timestamp"
+      ]
+    },
+    "LibraryEvent": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "LibraryEvent",
+      "type": "object",
+      "description": "Represents a library event or workshop.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the event."
+        },
+        "title": {
+          "type": "string",
+          "description": "Title of the event."
+        },
+        "description": {
+          "type": "string",
+          "description": "Description of the event."
+        },
+        "startTime": {
+          "type": "string",
+          "description": "Start time of the event.",
+          "format": "date-time"
+        },
+        "endTime": {
+          "type": "string",
+          "description": "End time of the event.",
+          "format": "date-time"
+        },
+        "location": {
+          "type": "string",
+          "description": "Location of the event."
+        },
+        "capacity": {
+          "type": "number",
+          "description": "Maximum capacity of the event."
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "description",
+        "startTime",
+        "endTime",
+        "location"
+      ]
+    },
+    "EventRegistration": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "EventRegistration",
+      "type": "object",
+      "description": "Represents a user's registration for a library event.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the registration."
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to UserAccount. (Relationship: UserAccount 1:N EventRegistration)"
+        },
+        "eventId": {
+          "type": "string",
+          "description": "Reference to LibraryEvent. (Relationship: LibraryEvent 1:N EventRegistration)"
+        },
+        "registrationDate": {
+          "type": "string",
+          "description": "Date and time of registration.",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "eventId",
+        "registrationDate"
+      ]
+    },
+    "Recommendation": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Recommendation",
+      "type": "object",
+      "description": "Represents a personalized recommendation for a user.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the recommendation."
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to UserAccount. (Relationship: UserAccount 1:N Recommendation)"
+        },
+        "resourceId": {
+          "type": "string",
+          "description": "Reference to LibraryResource. (Relationship: LibraryResource 1:N Recommendation)"
+        },
+        "recommendationDate": {
+          "type": "string",
+          "description": "Date and time of the recommendation.",
+          "format": "date-time"
+        },
+        "reason": {
+          "type": "string",
+          "description": "Reason for the recommendation (e.g., based on search history, borrowing history)."
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "resourceId",
+        "recommendationDate",
+        "reason"
+      ]
+    },
+    "MonthlyStatistic": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "MonthlyStatistic",
+      "type": "object",
+      "description": "Represents monthly statistics for a library.",
+      "properties": {
+        "library": {
+          "type": "string",
+          "description": "The name of the library branch."
+        },
+        "month": {
+          "type": "number",
+          "description": "The month of the statistic (1-12)."
+        },
+        "year": {
+          "type": "number",
+          "description": "The year of the statistic."
+        },
+        "loans": {
+          "type": "number",
+          "description": "Total number of loans for the month."
+        },
+        "users": {
+          "type": "number",
+          "description": "Total number of users attended for the month."
+        },
+        "advisory": {
+          "type": "number",
+          "description": "Total number of advisory sessions for the month."
+        },
+        "courses": {
+            "type": "number",
+            "description": "Total number of courses taught for the month."
+        }
+      },
+      "required": ["library", "month", "year", "loans", "users", "advisory", "courses"]
+    },
+    "SiteStatistic": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "SiteStatistic",
+      "type": "object",
+      "description": "Represents general site statistics, like visitor counts.",
+      "properties": {
+        "count": {
+          "type": "number",
+          "description": "A generic count for a statistic."
+        }
+      },
+      "required": ["count"]
+    },
+    "CertificateOfNoDebt": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "CertificateOfNoDebt",
+      "type": "object",
+      "description": "Represents a certificate of no debt for a user.",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "userName": { "type": "string" },
+        "userEmail": { "type": "string", "format": "email" },
+        "requestDate": { "type": "string", "format": "date-time" },
+        "issueDate": { "type": "string", "format": "date-time", "description": "Date the certificate was approved." },
+        "status": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "downloadEnabled": { "type": "boolean" },
+        "authorizedById": { "type": "string", "description": "UID of the admin who approved/rejected." },
+        "authorizedByName": { "type": "string" }
+      },
+      "required": ["id", "userId", "userName", "userEmail", "requestDate", "status", "downloadEnabled"]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/users/{userId}",
+        "definition": {
+          "entityName": "UserAccount",
+          "schema": {
+            "$ref": "#/backend/entities/UserAccount"
+          },
+          "description": "Stores user account information.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier for the user account."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}/certificates/{certificateId}",
+        "definition": {
+          "entityName": "CertificateOfNoDebt",
+          "schema": {
+            "$ref": "#/backend/entities/CertificateOfNoDebt"
+          },
+          "description": "Stores certificates of no debt for a specific user.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier for the user account."
+            },
+            {
+              "name": "certificateId",
+              "description": "The unique identifier for the certificate."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/certificates/{certificateId}",
+        "definition": {
+            "entityName": "CertificateOfNoDebt",
+            "schema": {
+                "$ref": "#/backend/entities/CertificateOfNoDebt"
+            },
+            "description": "A root-level collection for easy querying of all certificates by admins. Data is duplicated from the user's subcollection.",
+            "params": [
+                {
+                    "name": "certificateId",
+                    "description": "The unique identifier for the certificate, matching the ID in the user's subcollection."
+                }
+            ]
+        }
+      },
+      {
+        "path": "/users/{userId}/searchHistory/{searchHistoryId}",
+        "definition": {
+          "entityName": "SearchHistory",
+          "schema": {
+            "$ref": "#/backend/entities/SearchHistory"
+          },
+          "description": "Stores search history for a user.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier for the user account."
+            },
+            {
+              "name": "searchHistoryId",
+              "description": "The unique identifier for the search history entry."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}/eventRegistrations/{eventRegistrationId}",
+        "definition": {
+          "entityName": "EventRegistration",
+          "schema": {
+            "$ref": "#/backend/entities/EventRegistration"
+          },
+          "description": "Stores event registrations for a user.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier for the user account."
+            },
+            {
+              "name": "eventRegistrationId",
+              "description": "The unique identifier for the event registration."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}/recommendations/{recommendationId}",
+        "definition": {
+          "entityName": "Recommendation",
+          "schema": {
+            "$ref": "#/backend/entities/Recommendation"
+          },
+          "description": "Stores personalized recommendations for a user.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier for the user account."
+            },
+            {
+              "name": "recommendationId",
+              "description": "The unique identifier for the recommendation."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/libraryResources/{libraryResourceId}",
+        "definition": {
+          "entityName": "LibraryResource",
+          "schema": {
+            "$ref": "#/backend/entities/LibraryResource"
+          },
+          "description": "Stores library resources (books, articles, etc.).",
+          "params": [
+            {
+              "name": "libraryResourceId",
+              "description": "The unique identifier for the library resource."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/libraryEvents/{libraryEventId}",
+        "definition": {
+          "entityName": "LibraryEvent",
+          "schema": {
+            "$ref": "#/backend/entities/LibraryEvent"
+          },
+          "description": "Stores information about library events and workshops.",
+          "params": [
+            {
+              "name": "libraryEventId",
+              "description": "The unique identifier for the library event."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/monthlyStats/{statId}",
+        "definition": {
+          "entityName": "MonthlyStatistic",
+          "schema": {
+            "$ref": "#/backend/entities/MonthlyStatistic"
+          },
+          "description": "Stores monthly statistics for each library.",
+          "params": [
+            {
+              "name": "statId",
+              "description": "A unique identifier for the statistic entry, e.g., 'BCCM_2024_07'."
+            }
+          ]
+        }
+      },
+       {
+        "path": "/siteStats/{statId}",
+        "definition": {
+          "entityName": "SiteStatistic",
+          "schema": {
+            "$ref": "#/backend/entities/SiteStatistic"
+          },
+          "description": "Stores general site statistics, like visitor counts. A specific document ID like 'visitorCount' can be used.",
+          "params": [
+            {
+              "name": "statId",
+              "description": "The unique identifier for the statistic, e.g., 'visitorCount'."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "The Firestore structure is designed to support IntelliLib's core features, focusing on personalized recommendations, event management, user accounts, and search history. The design emphasizes authorization independence using path-based ownership for user-specific data and denormalization where necessary. Segregation is achieved by separating user-owned data (e.g., search history, event registrations, recommendations) into user-specific subcollections. This structure facilitates straightforward and secure security rules.\n\n*   `/users/{userId}`: Stores user account information. Provides basic profile data and is the root for user-owned data.\n*   `/users/{userId}/searchHistory/{searchHistoryId}`: Stores the search history for a user.  This is a subcollection of `/users/{userId}` and uses path-based ownership, simplifying security rules for accessing a specific user's search history. This supports QAPs by enabling list operations scoped to a specific user.\n*   `/users/{userId}/eventRegistrations/{eventRegistrationId}`: Stores event registrations for a user.  Path-based ownership ensures only the user can manage their registrations. Supports QAPs by enabling list operations for a specific user's event registrations.\n*   `/users/{userId}/recommendations/{recommendationId}`: Stores personalized recommendations for a user. Path-based ownership ensures only the user can access their recommendations. Supports QAPs by enabling list operations for a specific user's recommendations.\n*   `/libraryResources/{libraryResourceId}`: Stores library resources (books, articles, etc.). This collection is globally accessible for read operations, enabling efficient searching and discovery.  Write access would be restricted based on administrative roles (not explicitly defined in the provided entities but implied by the application description).\n*   `/libraryEvents/{libraryEventId}`: Stores information about library events and workshops. Publicly accessible for viewing event details. Update/delete access would be restricted to admins.\n\nThis structure prioritizes Authorization Independence by avoiding `get()` calls in security rules. Path-based ownership for user-specific data ensures that security rules can be based solely on `request.auth.uid` and the document path. The segregation of data into separate collections based on access requirements simplifies rule creation and maintenance. For LibraryResources, it would be expected that a role based access control system be set up, not provided in the design, so this data structure is intended to be extended to incorporate this."
+  }
+}
+
+    
+    
+    

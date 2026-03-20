@@ -1,0 +1,85 @@
+
+/**
+ * @fileoverview Firestore Security Rules for IntelliLib.
+ *
+ * Core Philosophy:
+ * This ruleset enforces a strict user-ownership model for data stored under
+ * `/users/{userId}`, ensuring that only the authenticated user can access their
+ * own data. Public read access is granted to most collections, while write
+ * access is restricted to administrators or specific conditions.
+ */
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+
+    function getRole(uid) {
+      return get(/databases/$(database)/documents/users/$(uid)).data.role;
+    }
+    
+    function isSuperAdmin() {
+      return isSignedIn() && getRole(request.auth.uid) == 'superadmin';
+    }
+
+    function isBibliotecario() {
+        return isSignedIn() && getRole(request.auth.uid) == 'bibliotecario';
+    }
+
+    function isBibliotecarioOrSuperAdmin() {
+        return isSuperAdmin() || isBibliotecario();
+    }
+    
+    match /users/{userId} {
+      allow get: if isOwner(userId) || isSuperAdmin();
+      allow list: if isBibliotecarioOrSuperAdmin();
+      allow create: if isOwner(userId);
+      allow update: if isOwner(userId) || isSuperAdmin();
+      allow delete: if isOwner(userId) || isSuperAdmin();
+    }
+    
+    match /users/{userId}/certificates/{certificateId} {
+      allow read, write: if isOwner(userId) || isBibliotecarioOrSuperAdmin();
+    }
+
+    match /users/{userId}/{subcollection}/{docId} {
+      allow read, write: if isOwner(userId);
+    }
+    
+    // Admins can query/read/update all certificates. Users can only create their own.
+    match /certificates/{certificateId} {
+        allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+        allow read, update: if isBibliotecarioOrSuperAdmin();
+        allow delete: if false; // Deleting from the root collection is disallowed.
+    }
+
+    match /libraryResources/{libraryResourceId} {
+      allow read: if true;
+      allow write: if isBibliotecarioOrSuperAdmin(); 
+    }
+
+    match /libraryEvents/{libraryEventId} {
+      allow read: if true;
+      allow write: if isBibliotecarioOrSuperAdmin(); 
+    }
+    
+    match /monthlyStats/{statId} {
+      allow get: if true;
+      allow list: if true;
+      allow create, update: if isBibliotecarioOrSuperAdmin();
+      allow delete: if isSuperAdmin();
+    }
+
+    match /siteStats/{statId} {
+        allow get: if true;
+        // Allow anyone to increment the counter. The client-side logic prevents spamming.
+        allow write: if true;
+    }
+  }
+}

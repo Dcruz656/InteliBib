@@ -1,0 +1,268 @@
+{
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "An old library archive room with shelves full of books and boxes.",
+      "imageUrl": "https://images.unsplash.com/photo-1683178861301-bd306d03dfd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcmNoaXZlJTIwbGlicmFyeXxlbnwwfHx8fDE3NjM1NzQ2OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "archive library"
+    },
+    {
+      "id": "2",
+      "description": "A modern server room with glowing lights on racks of computer equipment.",
+      "imageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkYXRhJTIwc2VydmVyfGVufDB8fHx8MTc2MzU3NDY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data server"
+    },
+    {
+      "id": "3",
+      "description": "A close-up of a bookshelf filled with colorful books.",
+      "imageUrl": "https://images.unsplash.com/photo-1758611970459-8dbe1a6b6be1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxib29rc2hlbGYlMjBjb21tdW5pY2F0aW9ufGVufDB8fHx8MTc2MzU3NDY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bookshelf communication"
+    },
+    {
+      "id": "4",
+      "description": "A person giving a presentation to a group of people in a workshop setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1646579886135-068c73800308?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b3Jrc2hvcCUyMHByZXNlbnRhdGlvbnxlbnwwfHx8fDE3NjM1Njc4MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "workshop presentation"
+    },
+    {
+      "id": "5",
+      "description": "A person sitting at a desk and typing on a laptop.",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx1c2VyJTIwcHJvZmlsZXxlbnwwfHx8fDE3NjM1NTA0MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "user profile"
+    },
+    {
+      "id": "6",
+      "description": "A library building exterior with modern architecture.",
+      "imageUrl": "https://images.unsplash.com/photo-1656849093674-937910978e7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsaWJyYXJ5JTIwYnVpbGRpbmd8ZW58MHx8fHwxNzYzNTY4Nzg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "library building"
+    },
+    {
+      "id": "7",
+      "description": "A librarian helping a person at a library reference desk.",
+      "imageUrl": "https://images.unsplash.com/photo-1763310225108-9e16920156f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZXNlYXJjaCUyMGhlbHB8ZW58MHx8fHwxNzYzNTc0Njk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "research help"
+    },
+    {
+      "id": "8",
+      "description": "A glowing digital globe showing data connections across the world.",
+      "imageUrl": "https://images.unsplash.com/photo-1483478550801-ceba5fe50e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkaWdpdGFsJTIwd29ybGR8ZW58MHx8fHwxNzYzNTc0Njk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital world"
+    },
+    {
+      "id": "9",
+      "description": "A stack of books being passed from one person to another.",
+      "imageUrl": "https://images.unsplash.com/photo-1760869028443-07e914573a7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsaWJyYXJ5JTIwdHJhbnNmZXJ8ZW58MHx8fHwxNzYzNTc0Njk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "library transfer"
+    },
+    {
+      "id": "10",
+      "description": "Students collaborating in a modern library study room.",
+      "imageUrl": "https://images.unsplash.com/photo-1758525862357-27fb39545240?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2xsYWJvcmF0aXZlJTIwc3R1ZHl8ZW58MHx8fHwxNzYzNTc0Njk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "collaborative study"
+    },
+    {
+      "id": "11",
+      "description": "A digital interface showing a network of data and documents.",
+      "imageUrl": "https://images.unsplash.com/photo-1629138144227-c157c21e1674?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGlnaXRhbCUyMHJlcG9zaXRvcnl8ZW58MHx8fHwxNzYzNTc0Njk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital repository"
+    },
+    {
+      "id": "12",
+      "description": "An open book with light shining from its pages, symbolizing knowledge.",
+      "imageUrl": "https://images.unsplash.com/photo-1759162429942-04c4f40cfd59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvcGVuJTIwa25vd2xlZGdlfGVufDB8fHx8MTc2MzU3NDY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "open knowledge"
+    },
+    {
+      "id": "13",
+      "description": "An abstract image of a neural network or artificial intelligence brain.",
+      "imageUrl": "https://images.unsplash.com/photo-1680783954745-3249be59e527?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlfGVufDB8fHx8MTc2MzUyMTQ2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "artificial intelligence"
+    },
+    {
+      "id": "14",
+      "description": "Abstract visualization of AI data processing.",
+      "imageUrl": "https://images.unsplash.com/photo-1717501220725-83f151c447e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWklMjBkYXRhfGVufDB8fHx8MTc2MzU3NDY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ai data"
+    },
+    {
+      "id": "15",
+      "description": "Glowing brain icon on a dark background, representing AI.",
+      "imageUrl": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhaSUyMGJyYWlufGVufDB8fHx8MTc2MzQ5ODI2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ai brain"
+    },
+    {
+      "id": "16",
+      "description": "Abstract colorful light trails, representing creative AI.",
+      "imageUrl": "https://images.unsplash.com/photo-1727434032765-9c4df88b6e02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhaSUyMGFic3RyYWN0fGVufDB8fHx8MTc2MzU3NDY5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ai abstract"
+    },
+    {
+      "id": "17",
+      "description": "A person teaching a workshop on information literacy.",
+      "imageUrl": "https://images.unsplash.com/photo-1760869028151-b40d91e88f4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxpbmZvcm1hdGlvbiUyMGxpdGVyYWN5fGVufDB8fHx8MTc2MzU3NDY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "information literacy"
+    },
+    {
+      "id": "18",
+      "description": "Colored blocks with question marks on them.",
+      "imageUrl": "https://images.unsplash.com/photo-1618285992209-a0d69673e7b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYXElMjBxdWVzdGlvbnN8ZW58MHx8fHwxNzYzNTc0Njk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "faq questions"
+    },
+    {
+      "id": "19",
+      "description": "Professional headshot of a woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1551836022-deb4988cc6c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjM1MzA3NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "20",
+      "description": "Professional headshot of a man.",
+      "imageUrl": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzYzNDk0OTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "21",
+      "description": "Professional headshot of a woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1581065178047-8ee15951ede6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjM1MzA3NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "22",
+      "description": "Professional headshot of a man.",
+      "imageUrl": "https://images.unsplash.com/photo-1543132220-3ec99c6094dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzYzNDk0OTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "23",
+      "description": "Professional headshot of a man.",
+      "imageUrl": "https://images.unsplash.com/photo-1568316674077-d72ee56de61c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzYzNDk0OTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "24",
+      "description": "Professional headshot of a woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1610631066894-62452ccb927c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjM1MzA3NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "25",
+      "description": "Professional headshot of a man.",
+      "imageUrl": "https://images.unsplash.com/photo-1568316674077-d72ee56de61c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzYzNDk0OTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "26",
+      "description": "Professional headshot of a woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1573496358961-3c82861ab8f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjM1MzA3NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "27",
+      "description": "Professional headshot of a woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjM1MzA3NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "28",
+      "description": "Professional headshot of a man.",
+      "imageUrl": "https://images.unsplash.com/photo-1568316674077-d72ee56de61c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzYzNDk0OTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "29",
+      "description": "Professional headshot of a woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1573496527892-904f897eb744?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZmVzc2lvbmFsJTIwd29tYW58ZW58MHx8fHwxNzYzNTMwNzcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "30",
+      "description": "Professional headshot of a woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjM1MzA3NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "31",
+      "description": "Professional headshot of a man.",
+      "imageUrl": "https://images.unsplash.com/photo-1556157382-97eda2d62296?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzYzNDk0OTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "32",
+      "description": "Professional headshot of a man.",
+      "imageUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzYzNDk0OTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "33",
+      "description": "Professional headshot of a woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjM1MzA3NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "34",
+      "description": "Professional headshot of a man.",
+      "imageUrl": "https://images.unsplash.com/photo-1562788869-4ed32648eb72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzYzNDk0OTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "35",
+      "description": "A modern workshop with 3D printers and tools.",
+      "imageUrl": "https://images.unsplash.com/photo-1669124806279-fe8f6fd91044?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYWtlcnNwYWNlJTIwd29ya3Nob3B8ZW58MHx8fHwxNzYzNTc0Njk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "makerspace workshop"
+    },
+    {
+      "id": "36",
+      "description": "Auditorium full of people attending a conference.",
+      "imageUrl": "https://images.unsplash.com/photo-1760292423997-07bf8521ec7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsaWJyYXJ5JTIwZXZlbnR8ZW58MHx8fHwxNzYzNTc0Njk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "library event"
+    },
+    {
+      "id": "37",
+      "description": "Close up on a book.",
+      "imageUrl": "https://images.unsplash.com/photo-1707858950461-f4551ea708e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxib29rJTIwY2xvc2V1cHxlbnwwfHx8fDE3NjM1NjgyNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book closeup"
+    },
+    {
+      "id": "38",
+      "description": "Man presenting a book to an audience.",
+      "imageUrl": "https://images.unsplash.com/photo-1734082134691-c9adaa8d6e2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxib29rJTIwcHJlc2VudGF0aW9ufGVufDB8fHx8MTc2MzU3NDY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book presentation"
+    },
+    {
+      "id": "39",
+      "description": "Person working on a laptop with code.",
+      "imageUrl": "https://images.unsplash.com/photo-1592629831013-5262474e2056?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxpbnRyb2R1Y3Rpb24lMjB0b3xlbnwwfHx8fDE3NjM1NzQ2OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "introduction to"
+    },
+    {
+      "id": "40",
+      "description": "Group of people in a meeting.",
+      "imageUrl": "https://picsum.photos/seed/40/1080/720",
+      "imageHint": "impact talk"
+    },
+    {
+      "id": "41",
+      "description": "A cinema with red seats.",
+      "imageUrl": "https://images.unsplash.com/photo-1762532264896-c70364efe09f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2luZW1hJTIwZGViYXRlfGVufDB8fHx8MTc2MzU3NDY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cinema debate"
+    },
+    {
+      "id": "42",
+      "description": "A person writing in a notebook with a laptop and scientific diagrams in the background.",
+      "imageUrl": "https://images.unsplash.com/photo-1758685848791-87860bb29292?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzY2llbnRpZmljJTIwd3JpdGluZ3xlbnwwfHx8fDE3NjM1NzQ2OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scientific writing"
+    },
+    {
+      "id": "43",
+      "description": "A desk with a laptop, notebooks, and a cup of coffee, arranged neatly.",
+      "imageUrl": "https://images.unsplash.com/photo-1669463837313-4fada884ad1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZXNlYXJjaCUyMG9yZ2FuaXphdGlvbnxlbnwwfHx8fDE3NjM1NzQ2OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "research organization"
+    },
+    {
+      "id": "44",
+      "description": "A magnifying glass over a book, focusing on the text to represent evaluation.",
+      "imageUrl": "https://images.unsplash.com/photo-1663660134340-ef69686ceb34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxpbmZvcm1hdGlvbiUyMGV2YWx1YXRpb258ZW58MHx8fHwxNzYzNTc0Njk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "information evaluation"
+    }
+  ]
+}
